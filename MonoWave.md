@@ -1,4 +1,3 @@
-```markdown
 # 코드 설명: MonoWave, MonoWaveUp, MonoWaveDown 클래스
 
 이 코드는 금융 시장 데이터, 특히 파동 패턴 분석에 사용될 가능성이 높은 `MonoWave`라는 기본 클래스와 이를 상속하는 `MonoWaveUp` 및 `MonoWaveDown` 클래스를 정의합니다.
@@ -387,5 +386,3 @@ def points(self):
 ```
 
 * `points`: 하강 파동의 고점(`self.high`)과 저점(`self.low`)을 튜플로 반환합니다. `self.low`는 유효한 저점을 찾지 못한 경우 `None`일 수 있습니다.
-
-```
